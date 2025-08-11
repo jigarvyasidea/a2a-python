@@ -1,0 +1,15 @@
+# These are supported funding model platforms for the A2A Protocol project
+
+github: [a2a-protocol] # GitHub Sponsors-enabled username(s) for this project
+patreon: a2aprotocol # Patreon username
+open_collective: a2a-protocol # Open Collective username
+ko_fi: a2aprotocol # Ko-fi username
+tidelift: npm/a2a-protocol # Tidelift package name (example for npm)
+community_bridge: a2a-protocol # Community Bridge project name
+liberapay: a2aprotocol # Liberapay username
+issuehunt: a2aprotocol # IssueHunt username
+lfx_crowdfunding: a2a-protocol # LFX Crowdfunding project name
+polar: a2aprotocol # Polar username
+buy_me_a_coffee: a2aprotocol # Buy Me a Coffee username
+thanks_dev: a2aprotocol # thanks.dev username
+custom: ['https://a2a-protocol.org/donate', 'https://opencollective.com/a2a-protocol']
